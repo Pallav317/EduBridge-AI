@@ -67,26 +67,4 @@ A production deployment can use:
 - **Code quality:** separated HTML/CSS/JS with documented purpose.
 - **Presentation:** prototype includes learner and teacher views.
 
-## 8. Demo video
-Record a screen capture of the following flow:
-1. Open EduBridge AI landing page.
-2. Explain the education access problem in 15–20 seconds.
-3. Select Hindi/Hinglish and Beginner.
-4. Ask the algebra example.
-5. Show detected learning gap + step-by-step explanation.
-6. Ask a science question.
-7. Show the adaptive response.
-8. Show Teacher Insight and explain intervention signals.
-9. Close with the production architecture and impact.
 
-Keep the video comfortably below the 10-minute maximum.
-
-## 9. Team
-Add your actual team member names, college/institution and contact details before final submission.
-
-## 10. Submission checklist
-- [ ] Prototype link (or local-run instructions)
-- [ ] GitHub repository
-- [ ] README
-- [ ] Demo video ≤ 10 minutes
-- [ ] Actual team details added
