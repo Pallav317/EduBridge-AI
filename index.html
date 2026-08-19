@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduBridge AI — Equitable Learning Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">E</span><div><b>EduBridge AI</b><small>Equitable Learning Assistant</small></div></div>
+    <div class="pill">Prototype • Phase 1</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">AI FOR EQUITABLE EDUCATION ACCESS</span>
+        <h1>Learn in the way <span>you understand.</span></h1>
+        <p>EduBridge AI detects a learner's confusion, explains the concept step-by-step, adapts difficulty, and supports multiple languages — in one simple learning workspace.</p>
+        <button class="primary" onclick="document.getElementById('workspace').scrollIntoView({behavior:'smooth'})">Try the prototype ↓</button>
+      </div>
+      <div class="hero-card">
+        <div class="mini-label">Learning loop</div>
+        <div class="flow"><span>Ask</span><i>→</i><span>Detect gap</span><i>→</i><span>Explain</span><i>→</i><span>Practice</span></div>
+        <div class="impact"><b>3</b><span>core access barriers addressed</span><b>∞</b><span>adaptive learning paths</span></div>
+      </div>
+    </section>
+
+    <section id="workspace" class="workspace">
+      <aside class="panel sidebar">
+        <h3>Learner profile</h3>
+        <label>Language
+          <select id="language">
+            <option>English</option><option>Hindi</option><option>Hinglish</option>
+          </select>
+        </label>
+        <label>Level
+          <select id="level">
+            <option>Beginner</option><option>Intermediate</option><option>Advanced</option>
+          </select>
+        </label>
+        <div class="progress"><div id="bar"></div></div>
+        <small id="progressText">Learning progress: 35%</small>
+        <hr>
+        <h4>Detected learning gaps</h4>
+        <div class="tags"><span>Algebra basics</span><span>Variables</span><span>Word problems</span></div>
+      </aside>
+
+      <section class="panel tutor">
+        <div class="section-head"><div><span class="eyebrow">GROUNDED DOUBT SOLVER</span><h2>Ask EduBridge</h2></div><span class="status">● Ready</span></div>
+        <div class="messages" id="messages">
+          <div class="msg ai"><b>EduBridge AI</b><p>Hi! Tell me what you're confused about. I’ll first identify the likely learning gap, then explain it at your selected level.</p></div>
+        </div>
+        <div class="quick">
+          <button onclick="setQuestion('I do not understand why 2x + 3 = 7 gives x = 2')">Algebra doubt</button>
+          <button onclick="setQuestion('Explain photosynthesis simply')">Science concept</button>
+          <button onclick="setQuestion('Give me an easy practice question')">Practice</button>
+        </div>
+        <div class="composer"><input id="question" placeholder="Type your doubt here..." onkeydown="if(event.key==='Enter')ask()"><button class="primary" onclick="ask()">Ask AI</button></div>
+      </section>
+    </section>
+
+    <section class="features">
+      <div><span>01</span><h3>Confusion detection</h3><p>Maps a learner question to a likely concept gap before explaining it.</p></div>
+      <div><span>02</span><h3>Adaptive explanation</h3><p>Adjusts language and difficulty using the learner profile.</p></div>
+      <div><span>03</span><h3>Practice loop</h3><p>Generates a next-step question so the learner can verify understanding.</p></div>
+    </section>
+
+    <section class="teacher panel">
+      <div><span class="eyebrow">TEACHER INSIGHT</span><h2>See who needs help before they fall behind.</h2><p>The prototype converts learner interactions into simple intervention signals.</p></div>
+      <div class="students">
+        <div class="student"><b>Riya</b><span class="risk high">Needs attention</span><small>Algebra • 3 repeated errors</small></div>
+        <div class="student"><b>Arjun</b><span class="risk medium">Improving</span><small>Fractions • 72% mastery</small></div>
+        <div class="student"><b>Meena</b><span class="risk low">On track</span><small>Geometry • 91% mastery</small></div>
+      </div>
+    </section>
+  </main>
+  <footer>EduBridge AI • Hackathon Phase 1 Prototype • Built for equitable, personalized learning</footer>
+  <script src="script.js"></script>
+</body>
+</html>
